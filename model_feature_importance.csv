@@ -1,0 +1,11 @@
+Feature,Importance
+TermInMonths,0.4807360884365508
+InitialInterestRate,0.1729185662202677
+GrossApproval,0.1390144240001206
+CollateralInd_Y,0.04218884064422384
+JobsSupported,0.04055534615372249
+NAICS_Sector,0.03440902273595091
+SBA_Guarantee_Pct,0.031893737189141284
+RevolverStatus_Y,0.018925442945623476
+BusinessAge_New Business or 2 years or less,0.012673364910800827
+BusinessAge_Existing or more than 2 years old,0.009459503901966954

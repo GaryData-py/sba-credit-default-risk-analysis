@@ -1,0 +1,5 @@
+rate_tier,resolved_loans,avg_loan_size,charge_off_rate_pct,total_chargeoff_millions
+1. Under 6%,29936,726958.0,3.35,240.28
+2. 6.0% - 8.99%,30069,451873.0,9.89,519.6
+3. 9.0% - 11.99%,18379,332438.0,15.33,267.05
+4. 12%+,4417,67345.0,31.81,72.23
